@@ -1,0 +1,26 @@
+# ROS 2 build artifacts
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+yolo_env/
+venv/
+env/
+
+# Deep learning weights (store via releases, ignore large checkpoints)
+*.pt
+*.onnx
+*.engine
+
+# OS & Editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
